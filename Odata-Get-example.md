@@ -1,6 +1,6 @@
-*This is based upon the configuration file is loaded into a variable as a string called $Config
+_This is based upon the configuration file is loaded into a variable as a string called $Config_
 
-*The module is allready installed and importet, if not you can do the follwing
+_The module is allready installed and importet, if not you can do the following_
 ```
 Install-Module -Name d365fo.integrations
 Import-Module d365fo.integrations
