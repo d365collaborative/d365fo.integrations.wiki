@@ -1,4 +1,10 @@
-*This is based upon the configuration file is loaded into a variable as a string called $Config*
+*This is based upon the configuration file is loaded into a variable as a string called $Config
+
+*The module is allready installed and importet, if not you can do the follwing
+```
+Install-Module -Name d365fo.integrations
+Import-Module d365fo.integrations
+```
 
 1. Lets get the Data Entities
 
