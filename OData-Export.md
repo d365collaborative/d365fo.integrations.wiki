@@ -1,4 +1,5 @@
 _This is based upon a Authority configuration is loaded into $Config_
+
 On how to do this, please take a look at the Authority configuration page
 
 _The module is allready installed and importet, if not you can do the following_
