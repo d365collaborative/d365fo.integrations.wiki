@@ -1,4 +1,6 @@
-_This is based upon the configuration file is loaded into a variable as a string called $Config_
+_This is based upon a Authority configuration is loaded into $Config_
+
+On how to do this, please take a look at the Authority configuration page
 
 _The module is allready installed and importet, if not you can do the following_
 ```
@@ -9,8 +11,9 @@ Import-Module d365fo.integrations
 1. Lets first find a Entity we can use 
 
 ```
-$dataEntityJson = Get-D365Rest -Configuration $Config -Entity "data" | convertfrom-json
-$dataEntityJson.value | where-object name -like "*Title*"
+$dataEntityJson = Export-D365OData @Config -Entity "data" `
+| convertfrom-json $dataEntityJson.value `
+| where-object name -like "*Title*"
 ```
 
 
@@ -22,7 +25,7 @@ Titles | EntitySet | Titles
 2. Lets find it in the metadata and get the EntitySet
 
 ```
-$metaData = Get-D365Rest -Configuration $Config -Entity 'data/$metadata'
+$metaData = Export-D365OData @Config -Entity 'data/$metadata'
 $xml = New-Object -TypeName System.Xml.XmlDocument
 $xml.LoadXml($metadata)
 $man = New-Object -TypeName System.Xml.XmlNameSpaceManager($xml.NameTable)
@@ -49,7 +52,6 @@ $xml.selectSingleNode("//edm:EntityType[@Name='Title']",$man)
 ```
 '{ "@odata.type": "#Microsoft.Dynamics.DataEntities.Title","TitleId" : "Jedi Initiate"}' | Out-file C:\temp\jediInitiate.json 
 ```
-
 
 ```
 '{ "@odata.type": "#Microsoft.Dynamics.DataEntities.Title","TitleId" : "Jedi Padawan"}' | Out-file C:\temp\jediPadawan.json
