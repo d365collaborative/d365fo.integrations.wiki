@@ -15,7 +15,10 @@ Lets export some users
 1. Create a Export job, goto  Modules > System Administration > Data Management > Export
 
 ex:
+[[images/UserExport.png]]
+2. Create a Recurring Data Job
 
-
+ex:
+[[images/UserExportRecurring.png]]
 
 
