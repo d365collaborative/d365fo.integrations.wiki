@@ -45,7 +45,9 @@ Workers|EntitySet|Workers
 4. Lets find a worker, lets take 4711, and just convert him to json rightaway
 
 ```
-$worker = Export-D365OData @Config -Entity "data/Workers?`$filter=PersonnelNumber eq '4711'" | ConvertFrom-Json`
+$worker = Export-D365OData @Config `
+-Entity "data/Workers?`$filter=PersonnelNumber eq '4711'" `
+| ConvertFrom-Json`
 ```
 
 
