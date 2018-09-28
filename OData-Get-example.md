@@ -1,4 +1,5 @@
-_This is based upon the configuration file is loaded into a variable as a string called $Config_
+_This is based upon a Authority configuration is loaded into $Config_
+On how to do this, please take a look at the Authority configuration page
 
 _The module is allready installed and importet, if not you can do the following_
 ```
@@ -9,7 +10,7 @@ Import-Module d365fo.integrations
 1. Lets get the Data Entities
 
 ```
-$dataEntity = Get-D365Rest -Configuration $Config -Entity 'data'
+$dataEntity = Export-D365OData @Config -Entity 'data'
 ```
 
 
@@ -42,7 +43,7 @@ Workers|EntitySet|Workers
 4. Lets find a worker, lets take 4711, and just convert him to json rightaway
 
 ```
-$worker = Get-D365Rest -Configuration $Config -Entity "data/Workers?`$filter=PersonnelNumber eq '4711'" | ConvertFrom-Json`
+$worker = Export-D365OData @Config -Entity "data/Workers?`$filter=PersonnelNumber eq '4711'" | ConvertFrom-Json`
 ```
 
 
