@@ -13,7 +13,7 @@ Lets import some users
 1. Create a Import job, goto  Modules > System Administration > Data Management > Import
 
 ex:
-[[images/UserImport.png]]
+[[images/UserImport.PNG]]
 2. Create a Recurring Data Job
 Save the ID, we need it when uploading a package
 ex:
