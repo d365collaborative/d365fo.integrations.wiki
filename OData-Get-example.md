@@ -24,7 +24,9 @@ $dataEntityJson = convertfrom-json $dataentity
 3. Lets find some something regarding workers and sort the result
 
 ```
-$dataEntityJson.value | where-object name -like '*Worker*' |Sort-Object -Descending -Property name
+$dataEntityJson.value `
+| where-object name -like '*Worker*' `
+| Sort-Object -Descending -Property name
 ```
 
 
