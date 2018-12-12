@@ -22,7 +22,7 @@ ex:
 3. Locate the data job, goto Workspaces > System Administration > Data Management > Data Management IT
 [[images/UserImportRecurringInfo.png]]
 
-4. Locate the data job, goto Workspaces > System Administration > Data Management > Data Management IT
+4. Locate the job **ID**
 [[images/UserImportRecurringDetails.png]]
 
 Lets update a file to using powershell
