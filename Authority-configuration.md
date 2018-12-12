@@ -15,7 +15,9 @@ To make this easy it is possible to persist the variable between sessions
 
 Storing a Authority configuration is done like this
 We also stores the url for the environment you need to call
+
 ```
+# Old school multi line
 Set-D365AuthorityConfig `
 -D365FOUrl  "https://usnconeboxax1aos.cloud.onebox.dynamics.com" `
 -Authority "https://sts.windows.net/yourdomain" `
@@ -23,6 +25,15 @@ Set-D365AuthorityConfig `
 -ClientSecret "YourClientSecret" `
 -Persist `
 -ConfigName "Config1"
+
+# Hashtable parameters
+$params = @{}
+$params.D365FOUrl = "https://usnconeboxax1aos.cloud.onebox.dynamics.com"
+$params.Authority = "https://sts.windows.net/yourdomain"
+$params.ClientId = "YourClientId"
+$params.ClientSecret = "YourClientSecret"
+$params.ConfigName = "Config1"
+Set-D365AuthorityConfig @params -Persist
 ```
 Getting the configuration is done like this
 ```
