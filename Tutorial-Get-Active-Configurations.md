@@ -1,4 +1,4 @@
-﻿# **Get active D365FO configuration**
+﻿# **Get active D365FO environment configuration**
 
 This tutorial will show you how to list the current (if any) D365FO environment configuration.
 

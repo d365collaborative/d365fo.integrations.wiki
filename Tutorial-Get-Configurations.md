@@ -1,4 +1,4 @@
-﻿# **Get D365FO configurations**
+﻿# **Get D365FO environment configurations**
 
 This tutorial will show you how to list all stored configurations and there different values.
 

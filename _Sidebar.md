@@ -5,6 +5,8 @@
 * [Import d365fo.integrations module](https://github.com/d365collaborative/d365fo.integrations/wiki/Tutorial-Import-Module)
 * [List available commands from d365fo.integrations module](https://github.com/d365collaborative/d365fo.integrations/wiki/Tutorial-List-Commands)
 * [Get help content for a command](https://github.com/d365collaborative/d365fo.integrations/wiki/Tutorial-Show-Help)
-
-### **How To**
-* [List All OData Entities](https://github.com/d365collaborative/d365fo.integrations/wiki/How-To-Start-Stop-List-D365FO-Services)
+* [Add configuration for D365FO environment](https://github.com/d365collaborative/d365fo.integrations/wiki/Tutorial-Add-Configuration)
+* [Get D365FO environment configurations](https://github.com/d365collaborative/d365fo.integrations/wiki/Tutorial-Get-Configurations)
+* [Set active D365FO environment configuration](https://github.com/d365collaborative/d365fo.integrations/wiki/Tutorial-Set-Active-Configuration-Temporary)
+* [Get active D365FO environment configuration](https://github.com/d365collaborative/d365fo.integrations/wiki/Tutorial-Get-Active-Configurations)
+* [Get D365FO OData entities](https://github.com/d365collaborative/d365fo.integrations/wiki/Tutorial-Get-OData-Entities)
